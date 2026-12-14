@@ -1,4 +1,4 @@
-# RK Digital Solutions: Agency site + VitaCare demo store + Admin
+# Colab: Agency site + VitaCare demo store + Admin
 Routes: `/` agency, `/healthcare-store` demo store, `/admin` dashboard.
 ## Run on Windows (VS Code terminal)
 1. Install Node.js LTS from nodejs.org

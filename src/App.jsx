@@ -9,4 +9,4 @@ export default function App(){return <>
 <Route index element={<Home/>}/><Route path="shop" element={<Shop/>}/><Route path="product/:id" element={<Product/>}/>
 <Route path="cart" element={<Cart/>}/><Route path="checkout" element={<Checkout/>}/><Route path="order/:no" element={<Confirm/>}/><Route path="account" element={<Account/>}/></Route>
 <Route path="/admin" element={<Admin/>}/><Route path="*" element={<Navigate to="/"/>}/></Routes>
-<a className="wa" aria-label="Chat on WhatsApp" target="_blank" rel="noreferrer" href={`https://wa.me/${PHONE}?text=${encodeURIComponent('Hi RK Digital Solutions, I would like to discuss a website for my business.')}`}>💬</a></>}
+<a className="wa" aria-label="Chat on WhatsApp" target="_blank" rel="noreferrer" href={`https://wa.me/${PHONE}?text=${encodeURIComponent('Hi Colab, I would like to discuss a website for my business.')}`}>💬</a></>}

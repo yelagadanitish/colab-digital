@@ -8,7 +8,7 @@ export function Card({p}){const {add}=useStore();return <article className="pcar
 <div className="pr"><b>{inr(p.price)}</b>{p.mrp>p.price&&<s>{inr(p.mrp)}</s>}</div>
 <div className="row"><button className="sbtn" disabled={p.stock<1} onClick={()=>add(p.id)}>{p.stock<1?'Out of stock':'Add to Cart'}</button><Link className="sbtn o" to={`/healthcare-store/product/${p.id}`}>View Details</Link></div></article>}
 export function StoreLayout(){const {cart,user}=useStore();const nav=useNavigate();const [q,setQ]=useState('');const n=cart.reduce((s,i)=>s+i.q,0)
-return <div className="store"><div className="demo-bar">Demo store by RK Digital Solutions. VitaCare is a fictional brand and no real orders are taken. <Link to="/">Back to agency site</Link></div>
+return <div className="store"><div className="demo-bar">Demo store by Colab. VitaCare is a fictional brand and no real orders are taken. <Link to="/">Back to agency site</Link></div>
 <header className="sh"><Link to="/healthcare-store" className="slogo">🌿 VitaCare</Link>
 <form className="search" onSubmit={e=>{e.preventDefault();nav('/healthcare-store/shop?q='+encodeURIComponent(q))}}><input aria-label="Search products" placeholder="Search products" value={q} onChange={e=>setQ(e.target.value)}/><button>Search</button></form>
 <nav><Link to="/healthcare-store/shop">Shop</Link><Link to="/healthcare-store/account">{user?user.name.split(' ')[0]:'Account'}</Link><Link to="/healthcare-store/cart" className="cartb">🛒 Cart{n>0&&<i>{n}</i>}</Link></nav></header>
